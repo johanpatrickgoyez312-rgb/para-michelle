@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Michelle ❤️👑😻 | Nuestro álbum de recuerdos</title>
+  <meta name="description" content="Un rincón hecho con todo mi amor para Michelle: nuestras fotos favoritas, 17 recuerdos, 2 videos y una canción que lleva su nombre.">
+  <meta name="theme-color" content="#4c1d95">
+  <meta property="og:title" content="Para Michelle ❤️👑😻">
+  <meta property="og:description" content="Nuestro álbum de recuerdos, hecho con amor.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://johanpatrickgoyez312-rgb.github.io/para-michelle/">
+  <meta property="og:image" content="https://johanpatrickgoyez312-rgb.github.io/para-michelle/assets/fotos/favorita-01.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon: un corazón morado/rosado, sin archivos extra -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c3aed'/%3E%3Cstop offset='1' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23g)' d='M32 56S8 42 8 24c0-9 7-16 15-16 5 0 9 3 11 7 2-4 6-7 11-7 8 0 15 7 15 16 0 18-24 32-24 32z'/%3E%3C/svg%3E">
+
+  <!-- Fuentes locales: la página se ve igual incluso sin internet -->
+  <link rel="preload" href="assets/fuentes/great-vibes-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fuentes/cormorant-garamond-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fuentes/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="css/styles.css">
+  <noscript>
+    <style>
+      /* Sin JavaScript la página sigue siendo 100 % visible */
+      .portada, .reproductor { display: none !important; }
+      body { overflow: auto !important; }
+      .reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ==========================================================
+       HEADER · navegación fija
+       ========================================================== -->
+  <header class="header" id="header">
+    <div class="contenedor header__inner">
+      <a class="logo" href="#inicio" aria-label="Volver al inicio">
+        <span class="logo__corona" aria-hidden="true">👑</span>
+        <span class="logo__texto">Para <em>Michelle</em></span>
+      </a>
+
+      <nav class="nav" id="menuPrincipal" aria-label="Menú principal">
+        <ul class="nav__lista">
+          <li><a class="nav__enlace activo" href="#inicio" aria-current="page">Inicio</a></li>
+          <li><a class="nav__enlace" href="#favoritas">Favoritas</a></li>
+          <li><a class="nav__enlace" href="#galeria">Galería</a></li>
+          <li><a class="nav__enlace" href="#videos">Videos</a></li>
+          <li><a class="nav__enlace" href="#carta">Mi carta</a></li>
+        </ul>
+        <p class="nav__nota" aria-hidden="true">❤️👑😻</p>
+      </nav>
+
+      <button class="boton-menu" id="botonMenu" type="button" aria-expanded="false" aria-controls="menuPrincipal" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ==========================================================
+         SECCIÓN 1 · PORTADA (HERO)
+         Para editar los apodos, el texto o la foto, cambia lo que
+         está dentro de esta sección.
+         ========================================================== -->
+    <section class="hero" id="inicio">
+      <div class="hero__corazones" aria-hidden="true">
+        <span class="corazon-flotante" style="--left: 6%;  --top: 24%; --size: 14px; --duracion: 10s; --retraso: -2s;">♥</span>
+        <span class="corazon-flotante" style="--left: 16%; --top: 72%; --size: 20px; --duracion: 13s; --retraso: -6s;">♥</span>
+        <span class="corazon-flotante" style="--left: 48%; --top: 14%; --size: 10px; --duracion: 11s; --retraso: -4s;">♥</span>
+        <span class="corazon-flotante" style="--left: 63%; --top: 78%; --size: 16px; --duracion: 12s; --retraso: -8s;">♥</span>
+        <span class="corazon-flotante" style="--left: 92%; --top: 30%; --size: 18px; --duracion: 9s;  --retraso: -1s;">♥</span>
+        <span class="corazon-flotante" style="--left: 86%; --top: 64%; --size: 11px; --duracion: 14s; --retraso: -5s;">♥</span>
+      </div>
+
+      <div class="contenedor hero__grid">
+        <div class="hero__texto">
+          <p class="hero__kicker reveal">Un pedacito de mi corazón, hecho página</p>
+
+          <div class="hero__nombre-grupo reveal" style="--delay: .08s">
+            <h1 class="hero__nombre">Michelle</h1>
+            <span class="hero__corona" aria-hidden="true">👑</span>
+          </div>
+
+          <!-- EDITAR AQUÍ: apodos cariñosos de Michelle -->
+          <p class="hero__apodos reveal" style="--delay: .16s">
+            <span>Michellita</span>
+            <span>mi amor</span>
+            <span>mi vida</span>
+            <span>mi corazón</span>
+            <span>mi angelito</span>
+            <span>mi muñequita</span>
+            <span>mi princesita</span>
+            <span>mi reinita tierna</span>
+          </p>
+
+          <p class="hero__descripcion reveal" style="--delay: .24s">
+            Este rincón guarda nuestras fotos, nuestros videos y un poquito de todo lo que siento por ti. Pasa despacio, mi amor: aquí cada recuerdo lleva tu nombre.
+          </p>
+
+          <div class="hero__acciones reveal" style="--delay: .32s">
+            <a class="boton boton--primario" href="#favoritas">
+              Explorar nuestros recuerdos
+              <svg class="boton__icono" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="currentColor"/>
+              </svg>
+            </a>
+            <a class="boton boton--secundario" href="#carta">Leer mi carta</a>
+          </div>
+
+          <p class="hero__datos reveal" style="--delay: .4s">
+            17 fotos <span>·</span> 2 videos <span>·</span> 1 canción <span>·</span> 1 amor de mi vida
+          </p>
+        </div>
+
+        <div class="hero__visual reveal" style="--delay: .2s">
+          <div class="hero__marco">
+            <!-- Retrato de Michelle (también aparece en la galería) -->
+            <img src="assets/fotos/retrato-michelle.jpeg"
+                 alt="Michelle, con pedrería en el rostro y una mirada serena"
+                 width="960" height="1280" fetchpriority="high">
+          </div>
+
+          <span class="hero__etiqueta">❤️ Mi persona favorita</span>
+
+          <!-- EDITAR AQUÍ: notita que acompaña el retrato -->
+          <div class="hero__nota">
+            <span class="hero__nota-corona" aria-hidden="true">👑</span>
+            <p class="hero__nota-kicker">Mi vista favorita</p>
+            <p class="hero__nota-frase">“Me encanta esa carita tranquila que pones a mi lado. Es mi versión favorita de la paz.”</p>
+            <span class="hero__nota-firma">Mi angelito 😻</span>
+          </div>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#favoritas">
+        <span aria-hidden="true"></span>
+        Desliza, mi amor
+      </a>
+    </section>
+    <!-- ==========================================================
+         SECCIÓN 2 · NUESTRAS 3 FOTOS FAVORITAS
+         Para cambiar una foto, reemplaza el archivo en assets/fotos.
+         Para cambiar su dedicatoria del visor, edita data-titulo y
+         data-frase del botón correspondiente.
+         ========================================================== -->
+    <section class="seccion favoritas" id="favoritas">
+      <div class="contenedor">
+        <header class="seccion__cabecera reveal">
+          <p class="seccion__kicker">❤️ Las que nunca me canso de mirar</p>
+          <h2 class="seccion__titulo">Nuestras 3 fotos <em>favoritas</em></h2>
+          <p class="seccion__intro">Tres fotos que se quedaron conmigo: tu risa, nuestro refugio y ese beso que todavía me desarma.</p>
+        </header>
+
+        <div class="favoritas__grid" aria-label="Nuestras tres fotos favoritas">
+
+          <!-- FAVORITA 01 · abrazo en el carro -->
+          <figure class="favorita reveal" style="--delay: .05s">
+            <button class="favorita__boton" type="button" data-abrir-lightbox
+                    data-titulo="Tu risa, mi calma"
+                    data-frase="Me encanta cuando cierras los ojos y te refugias en mí. En esa foto está todo lo que quiero cuidar, Michellita. ❤️"
+                    aria-label="Ver en grande la foto Tu risa, mi calma">
+              <span class="favorita__marco">
+                <img class="favorita__imagen" src="assets/fotos/favorita-01.jpeg"
+                     alt="Michelle abrazada a mí, con los ojos cerrados y una sonrisa tranquila"
+                     width="720" height="1280" loading="eager">
+                <span class="favorita__velo" aria-hidden="true"></span>
+                <span class="favorita__lupa" aria-hidden="true">+</span>
+                <span class="favorita__etiqueta">
+                  <span class="favorita__numero">01</span>
+                  <span class="favorita__rotulo">Tu risa, mi calma</span>
+                </span>
+              </span>
+            </button>
+          </figure>
+
+          <!-- FAVORITA 02 · frente con frente -->
+          <figure class="favorita reveal" style="--delay: .15s">
+            <button class="favorita__boton" type="button" data-abrir-lightbox
+                    data-titulo="Nuestro refugio"
+                    data-frase="Entre toda la gente, tú y yo encontramos nuestro pequeño mundo. Así quiero seguir: cerquita de ti, mi princesita. 😻"
+                    aria-label="Ver en grande la foto Nuestro refugio">
+              <span class="favorita__marco">
+                <img class="favorita__imagen" src="assets/fotos/favorita-02.jpeg"
+                     alt="Michelle y yo con las frentes juntas en medio de una celebración"
+                     width="960" height="1280" loading="eager">
+                <span class="favorita__velo" aria-hidden="true"></span>
+                <span class="favorita__lupa" aria-hidden="true">+</span>
+                <span class="favorita__etiqueta">
+                  <span class="favorita__numero">02</span>
+                  <span class="favorita__rotulo">Nuestro refugio</span>
+                </span>
+              </span>
+            </button>
+          </figure>
+
+          <!-- FAVORITA 03 · beso -->
+          <figure class="favorita reveal" style="--delay: .25s">
+            <button class="favorita__boton" type="button" data-abrir-lightbox
+                    data-titulo="Un beso tuyo"
+                    data-frase="Si pudiera pedir un deseo, pediría mil besos más como este y una vida entera para dártelos, mi reinita tierna. 👑"
+                    aria-label="Ver en grande la foto Un beso tuyo">
+              <span class="favorita__marco">
+                <img class="favorita__imagen" src="assets/fotos/favorita-03.jpeg"
+                     alt="Michelle dándome un beso en la mejilla con los ojos cerrados"
+                     width="960" height="1280" loading="eager">
+                <span class="favorita__velo" aria-hidden="true"></span>
+                <span class="favorita__lupa" aria-hidden="true">+</span>
+                <span class="favorita__etiqueta">
+                  <span class="favorita__numero">03</span>
+                  <span class="favorita__rotulo">Un beso tuyo</span>
+                </span>
+              </span>
+            </button>
+          </figure>
+
+        </div>
+
+        <p class="favoritas__desliza">Desliza para ver las tres ❤️</p>
+
+        <!-- ========================================================
+             MENSAJE PROTAGONISTA · debajo de las tres favoritas
+             EDITAR AQUÍ todas las palabras que quieras cambiar.
+             ======================================================== -->
+        <article class="mensaje reveal">
+          <span class="mensaje__comillas" aria-hidden="true">“</span>
+          <p class="mensaje__saludo">Michelle, mi princesita:</p>
+
+          <p>Me gusta que nuestra historia no sea perfecta como las de las películas. Es mejor: es de selfis en el carro, de tardes de gimnasio, de paseos en los que terminas en mi espalda y de noches arreglados en los que no puedo dejar de mirarte. Es real, es nuestra, y la guardo como lo más bonito que me ha pasado. ❤️</p>
+
+          <p>Contigo aprendí que el amor vive en los detalles: en un mensaje a mitad del día, en una mirada que lo dice todo, en la forma en que me abrazas cuando el mundo pesa. Eres mi reinita tierna y también mi mejor amiga; la persona con la que quiero reírme hasta de lo más tonto. 👑</p>
+
+          <p>No sé cuántas fotos nos faltan por tomarnos, pero sí sé que quiero tomarlas todas contigo, mi angelito. Que esta página te recuerde, cada vez que la abras, lo muchísimo que te amo, Michellita. 😻</p>
+
+          <div class="mensaje__divisor" aria-hidden="true">
+            <span></span><span class="mensaje__emojis">❤️👑😻</span><span></span>
+          </div>
+
+          <p class="mensaje__firma">Te amo, Michelle.</p>
+        </article>
+      </div>
+    </section>
+    <!-- ==========================================================
+         SECCIÓN 3 · GALERÍA DE NUESTROS MOMENTOS
+         Cada tarjeta tiene su frase debajo. El visor usa esa misma
+         frase: si la cambias aquí, también cambia en el modal.
+         ========================================================== -->
+    <section class="seccion galeria" id="galeria">
+      <div class="contenedor">
+        <header class="seccion__cabecera reveal">
+          <p class="seccion__kicker">😻 Nuestro día a día, sin filtros</p>
+          <h2 class="seccion__titulo">Nuestros <em>momentos</em></h2>
+          <p class="seccion__intro">Catorce pedacitos de nuestra historia: los planes improvisados, las risas, los abrazos y todo eso que hace que la vida contigo sea mi parte favorita del día.</p>
+        </header>
+
+        <div class="galeria__masonry">
+
+          <!-- FOTO 01 · beso con lentes -->
+          <figure class="foto reveal">
+            <div class="foto__interior">
+              <button class="foto__boton" type="button" data-abrir-lightbox data-titulo="Beso de casa"
+                      aria-label="Abrir en grande la foto Beso de casa">
+                <span class="foto__marco">
+                  <img class="foto__imagen" src="assets/fotos/galeria-01.jpeg"
+                       alt="Michelle y yo besándonos en casa; ella lleva lentes"
+                       width="959" height="1280" loading="lazy">
+                  <span class="foto__velo" aria-hidden="true"><span class="foto__ver">Ver recuerdo +</span></span>
+                </span>
+              </button>
+              <!-- EDITAR FRASE DE LA FOTO 01 AQUÍ -->
+              <figcaption class="foto__pie">
+                <span class="foto__numero">01</span>
+                <p class="foto__frase">Hasta con los lentes puestos me desarman tus besos, mi amor. ❤️</p>
+              </figcaption>
+            </div>
+          </figure>
+
+          <!-- FOTO 02 · abrazo en casa -->
+          <figure class="foto reveal">
+            <div class="foto__interior">
+              <button class="foto__boton" type="button" data-abrir-lightbox data-titulo="Nuestro refugio"
+                      aria-label="Abrir en grande la foto Nuestro refugio">
+                <span class="foto__marco">
+                  <img class="foto__imagen" src="assets/fotos/galeria-02.jpeg"
+                       alt="Michelle abrazándome por la espalda en casa"
+                       width="960" height="1280" loading="lazy">
+                  <span class="foto__velo" aria-hidden="true"><span class="foto__ver">Ver recuerdo +</span></span>
+                </span>
+              </button>
+              <!-- EDITAR FRASE DE LA FOTO 02 AQUÍ -->
+              <figcaption class="foto__pie">
+                <span class="foto__numero">02</span>
+                <p class="foto__frase">Mi lugar favorito no tiene dirección: es el hueco de tus brazos. 😻</p>
+              </figcaption>
+            </div>
+          </figure>
+
+          <!-- FOTO 03 · guante de boxeo -->
+          <figure class="foto reveal">
+            <div class="foto__interior">
+              <button class="foto__boton" type="button" data-abrir-lightbox data-titulo="Mi campeona"
+                      aria-label="Abrir en grande la foto Mi campeona">
+                <span class="foto__marco">
+                  <img class="foto__imagen" src="assets/fotos/galeria-03.jpeg"
+                       alt="Michelle con un guante de boxeo rosa en el gimnasio"
+                       width="960" height="1280" loading="lazy">
+                  <span class="foto__velo" aria-hidden="true"><span class="foto__ver">Ver recuerdo +</span></span>
+                </span>
+              </button>
+              <!-- EDITAR FRASE DE LA FOTO 03 AQUÍ -->
+              <figcaption class="foto__pie">
+                <span class="foto__numero">03</span>
+                <p class="foto__frase">Con guantes o sin ellos, siempre te llevas mi corazón, campeona. 👑</p>
+              </figcaption>
+            </div>
+          </figure>
+
+          <!-- FOTO 04 · paseo de noche -->
+          <figure class="foto reveal">
+            <div class="foto__interior">
+              <button class="foto__boton" type="button" data-abrir-lightbox data-titulo="Paseo de noche"
+                      aria-label="Abrir en grande la foto Paseo de noche">
+                <span class="foto__marco">
+                  <img class="foto__imagen" src="assets/fotos/galeria-04.jpeg"
+                       alt="Yo cargando a Michelle de espaldas en un mirador de noche"
+                       width="960" height="1280" loading="lazy">
+                  <span class="foto__velo" aria-hidden="true"><span class="foto__ver">Ver recuerdo +</span></span>
+                </span>
+              </button>
+              <!-- EDITAR FRASE DE LA FOTO 04 AQUÍ -->
+              <figcaption class="foto__pie">
+                <span class="foto__numero">04</span>
+                <p class="foto__frase">Que la vida me encuentre siempre cargándote, aunque sea de risa. ❤️</p>
+              </figcaption>
+            </div>
+          </figure>
+
+          <!-- FOTO 05 · retrato con pedrería -->
+          <figure class="foto reveal">
+            <div class="foto__interior">
+              <button class="foto__boton" type="button" data-abrir-lightbox data-titulo="Mi vista favorita"
+                      aria-label="Abrir en grande la foto Mi vista favorita">
+                <span class="foto__marco">
+                  <img class="foto__imagen" src="assets/fotos/galeria-05.jpeg"
+                       alt="Retrato de Michelle con pedrería en el rostro"
+                       width="960" height="1280" loading="lazy">
+                  <span class="foto__velo" aria-hidden="true"><span class="foto__ver">Ver recuerdo +</span></span>
+                </span>
+              </button>
+              <!-- EDITAR FRASE DE LA FOTO 05 AQUÍ -->
+              <figcaption class="foto__pie">
+                <span class="foto__numero">05</span>
+                <p class="foto__frase">Esa carita de ángel tiene la culpa de todas mis distracciones. 😻</p>
+              </figcaption>
+            </div>
+          </figure>
+
+          <!-- FOTO 06 · piscina -->
+          <figure class="foto reveal">
+            <div class="foto__interior">
+              <button class="foto__boton" type="button" data-abrir-lightbox data-titulo="Flotando contigo"
+                      aria-label="Abrir en grande la foto Flotando contigo">
+                <span class="foto__marco">
+                  <img class="foto__imagen" src="assets/fotos/galeria-06.jpeg"
+                       alt="Michelle y yo abrazados dentro de una piscina"
+                       width="960" height="1280" loading="lazy">
+                  <span class="foto__velo" aria-hidden="true"><span class="foto__ver">Ver recuerdo +</span></span>
+                </span>
+              </button>
+              <!-- EDITAR FRASE DE LA FOTO 06 AQUÍ -->
+              <figcaption class="foto__pie">
+                <span class="foto__numero">06</span>
+                <p class="foto__frase">Contigo hasta el agua se siente más tibia, mi vida. ❤️</p>
+              </figcaption>
+            </div>
+          </figure>
+
+          <!-- FOTO 07 · gesto de silencio -->
+          <figure class="foto reveal">
+            <div class="foto__interior">
+              <button class="foto__boton" type="button" data-abrir-lightbox data-titulo="Shhh… es nuestro"
+                      aria-label="Abrir en grande la foto Shhh es nuestro">
+                <span class="foto__marco">
+                  <img class="foto__imagen" src="assets/fotos/galeria-07.jpeg"
+                       alt="Selfi de Michelle y yo al aire libre; ella hace el gesto de silencio"
+                       width="960" height="1280" loading="lazy">
+                  <span class="foto__velo" aria-hidden="true"><span class="foto__ver">Ver recuerdo +</span></span>
+                </span>
+              </button>
+              <!-- EDITAR FRASE DE LA FOTO 07 AQUÍ -->
+              <figcaption class="foto__pie">
+                <span class="foto__numero">07</span>
+                <p class="foto__frase">Nuestro secreto es simple: tú y yo, siempre. 😻</p>
+              </figcaption>
+            </div>
+          </figure>
+
+          <!-- FOTO 08 · gym juntos -->
+          <figure class="foto reveal">
+            <div class="foto__interior">
+              <button class="foto__boton" type="button" data-abrir-lightbox data-titulo="Mi compañera de gym"
+                      aria-label="Abrir en grande la foto Mi compañera de gym">
+                <span class="foto__marco">
+                  <img class="foto__imagen" src="assets/fotos/galeria-08.jpeg"
+                       alt="Michelle y yo abrazados frente al espejo del gimnasio"
+                       width="960" height="1280" loading="lazy">
+                  <span class="foto__velo" aria-hidden="true"><span class="foto__ver">Ver recuerdo +</span></span>
+                </span>
+              </button>
+              <!-- EDITAR FRASE DE LA FOTO 08 AQUÍ -->
+              <figcaption class="foto__pie">
+                <span class="foto__numero">08</span>
+                <p class="foto__frase">Mi compañera de gym y mi persona favorita en cualquier plan. ❤️</p>
+              </figcaption>
+            </div>
+          </figure>
+
+          <!-- FOTO 09 · paseo por la tienda -->
+          <figure class="foto reveal">
+            <div class="foto__interior">
+              <button class="foto__boton" type="button" data-abrir-lightbox data-titulo="Un paseo cualquiera"
+                      aria-label="Abrir en grande la foto Un paseo cualquiera">
+                <span class="foto__marco">
+                  <img class="foto__imagen" src="assets/fotos/galeria-09.jpeg"
+                       alt="Selfi de Michelle y yo dentro de una tienda"
+                       width="960" height="1280" loading="lazy">
+                  <span class="foto__velo" aria-hidden="true"><span class="foto__ver">Ver recuerdo +</span></span>
+                </span>
+              </button>
+              <!-- EDITAR FRASE DE LA FOTO 09 AQUÍ -->
+              <figcaption class="foto__pie">
+                <span class="foto__numero">09</span>
+                <p class="foto__frase">Hasta comprando cualquier cosita, contigo todo se vuelve un recuerdo. ❤️</p>
+              </figcaption>
+            </div>
+          </figure>
+
+          <!-- FOTO 10 · noche de gala -->
+          <figure class="foto reveal">
+            <div class="foto__interior">
+              <button class="foto__boton" type="button" data-abrir-lightbox data-titulo="Noche de gala"
+                      aria-label="Abrir en grande la foto Noche de gala">
+                <span class="foto__marco">
+                  <img class="foto__imagen" src="assets/fotos/galeria-10.jpeg"
+                       alt="Michelle y yo abrazados en un balcón de noche, vestidos para una ocasión especial"
+                       width="960" height="1280" loading="lazy">
+                  <span class="foto__velo" aria-hidden="true"><span class="foto__ver">Ver recuerdo +</span></span>
+                </span>
+              </button>
+              <!-- EDITAR FRASE DE LA FOTO 10 AQUÍ -->
+              <figcaption class="foto__pie">
+                <span class="foto__numero">10</span>
+                <p class="foto__frase">Esa noche, entre luces y vestidos, solo te veía a ti. 😻</p>
+              </figcaption>
+            </div>
+          </figure>
+
+          <!-- FOTO 11 · foto horizontal, se muestra completa (sin recortes) -->
+          <figure class="foto foto--panoramica reveal">
+            <div class="foto__interior">
+              <button class="foto__boton" type="button" data-abrir-lightbox data-titulo="Así, de cerca"
+                      aria-label="Abrir en grande la foto Así de cerca">
+                <span class="foto__marco">
+                  <img class="foto__imagen" src="assets/fotos/galeria-11.jpeg"
+                       alt="Michelle y yo muy cerca, ella con labial rojo y un vestido brillante"
+                       width="1280" height="960" loading="lazy">
+                  <span class="foto__velo" aria-hidden="true"><span class="foto__ver">Ver recuerdo +</span></span>
+                </span>
+              </button>
+              <!-- EDITAR FRASE DE LA FOTO 11 AQUÍ -->
+              <figcaption class="foto__pie">
+                <span class="foto__numero">11</span>
+                <p class="foto__frase">Elegante, preciosa y mía; pero lo que más me gusta sigue siendo tu risa. 👑</p>
+              </figcaption>
+            </div>
+          </figure>
+
+          <!-- FOTO 12 · mi fan en el gym -->
+          <figure class="foto reveal">
+            <div class="foto__interior">
+              <button class="foto__boton" type="button" data-abrir-lightbox data-titulo="Mi fan favorita"
+                      aria-label="Abrir en grande la foto Mi fan favorita">
+                <span class="foto__marco">
+                  <img class="foto__imagen" src="assets/fotos/galeria-12.jpeg"
+                       alt="Yo posando frente al espejo del gimnasio mientras Michelle me abraza"
+                       width="960" height="1280" loading="lazy">
+                  <span class="foto__velo" aria-hidden="true"><span class="foto__ver">Ver recuerdo +</span></span>
+                </span>
+              </button>
+              <!-- EDITAR FRASE DE LA FOTO 12 AQUÍ -->
+              <figcaption class="foto__pie">
+                <span class="foto__numero">12</span>
+                <p class="foto__frase">Mi fan número uno, mi compañera de sudor y risas. ❤️</p>
+              </figcaption>
+            </div>
+          </figure>
+
+          <!-- FOTO 13 · carita de muñequita -->
+          <figure class="foto reveal">
+            <div class="foto__interior">
+              <button class="foto__boton" type="button" data-abrir-lightbox data-titulo="Carita de muñequita"
+                      aria-label="Abrir en grande la foto Carita de muñequita">
+                <span class="foto__marco">
+                  <img class="foto__imagen" src="assets/fotos/galeria-13.jpeg"
+                       alt="Selfi de Michelle con lentes y pucheros, a mi lado"
+                       width="960" height="1280" loading="lazy">
+                  <span class="foto__velo" aria-hidden="true"><span class="foto__ver">Ver recuerdo +</span></span>
+                </span>
+              </button>
+              <!-- EDITAR FRASE DE LA FOTO 13 AQUÍ -->
+              <figcaption class="foto__pie">
+                <span class="foto__numero">13</span>
+                <p class="foto__frase">Con lentes, con pucheros o sonriendo: siempre eres mi carita favorita. 😻</p>
+              </figcaption>
+            </div>
+          </figure>
+
+          <!-- FOTO 14 · de viaje juntos -->
+          <figure class="foto reveal">
+            <div class="foto__interior">
+              <button class="foto__boton" type="button" data-abrir-lightbox data-titulo="De viaje contigo"
+                      aria-label="Abrir en grande la foto De viaje contigo">
+                <span class="foto__marco">
+                  <img class="foto__imagen" src="assets/fotos/galeria-14.jpeg"
+                       alt="Michelle y yo posando frente al espejo durante un viaje"
+                       width="960" height="1280" loading="lazy">
+                  <span class="foto__velo" aria-hidden="true"><span class="foto__ver">Ver recuerdo +</span></span>
+                </span>
+              </button>
+              <!-- EDITAR FRASE DE LA FOTO 14 AQUÍ -->
+              <figcaption class="foto__pie">
+                <span class="foto__numero">14</span>
+                <p class="foto__frase">Este recuerdo es de un viaje que hicimos juntos. ❤️</p>
+              </figcaption>
+            </div>
+          </figure>
+        </div>
+
+        <p class="galeria__nota reveal">Toca cualquier foto para verla en grande y leer su dedicatoria. ❤️</p>
+      </div>
+    </section>
+    <!-- ==========================================================
+         SECCIÓN 4 · NUESTROS VIDEOS ESPECIALES
+         Los dos videos viven en assets/videos. Debajo de cada uno
+         puedes editar su título y su dedicatoria.
+         ========================================================== -->
+    <section class="seccion videos" id="videos">
+      <div class="contenedor">
+        <header class="seccion__cabecera seccion__cabecera--clara reveal">
+          <p class="seccion__kicker">👑 Dos recuerdos que se mueven</p>
+          <h2 class="seccion__titulo">Nuestros videos <em>especiales</em></h2>
+          <p class="seccion__intro">Porque hay momentos que una foto no alcanza a guardar: tu risa, tu voz y esa forma tuya de hacer que todo se sienta más bonito.</p>
+        </header>
+
+        <div class="videos__grid">
+
+          <!-- VIDEO 01 · el tobogán -->
+          <article class="video-card reveal">
+            <div class="video-card__interior">
+              <div class="video-card__marco">
+                <video class="video-card__player"
+                       poster="assets/videos/poster-tobogan.jpg"
+                       preload="metadata" playsinline
+                       title="La risa que baja a toda velocidad">
+                  <source src="assets/videos/video-tobogan.mp4" type="video/mp4">
+                  Tu navegador no puede reproducir este video.
+                </video>
+
+                <button class="video-card__play" type="button" aria-label="Reproducir el video La risa que baja a toda velocidad">
+                  <span class="video-card__play-icono" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+                  </span>
+                  <span class="video-card__play-texto">Reproducir recuerdo</span>
+                </button>
+
+                <span class="video-card__duracion" aria-hidden="true">00:09</span>
+              </div>
+
+              <div class="video-card__info">
+                <span class="video-card__numero">Recuerdo en movimiento · 01</span>
+                <h3>La risa que baja a toda velocidad</h3>
+                <!-- EDITAR DEDICATORIA DEL VIDEO 01 AQUÍ -->
+                <p>Te subes a los toboganes como si tuvieras cinco años y yo me enamoro otra vez viéndote reír. Ojalá la vida me deje acompañarte en todas tus aventuras, mi reinita tierna. 👑</p>
+                <span class="video-card__emojis" aria-hidden="true">❤️ 👑 😻</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- VIDEO 02 · su carita -->
+          <article class="video-card reveal" style="--delay: .12s">
+            <div class="video-card__interior">
+              <div class="video-card__marco">
+                <video class="video-card__player"
+                       poster="assets/videos/poster-carita.jpg"
+                       preload="metadata" playsinline
+                       title="Tu carita, mi lugar favorito">
+                  <source src="assets/videos/video-carita.mp4" type="video/mp4">
+                  Tu navegador no puede reproducir este video.
+                </video>
+
+                <button class="video-card__play" type="button" aria-label="Reproducir el video Tu carita, mi lugar favorito">
+                  <span class="video-card__play-icono" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+                  </span>
+                  <span class="video-card__play-texto">Reproducir recuerdo</span>
+                </button>
+
+                <span class="video-card__duracion" aria-hidden="true">00:07</span>
+              </div>
+
+              <div class="video-card__info">
+                <span class="video-card__numero">Recuerdo en movimiento · 02</span>
+                <h3>Tu carita, mi lugar favorito</h3>
+                <!-- EDITAR DEDICATORIA DEL VIDEO 02 AQUÍ -->
+                <p>No importa el ángulo, si estás de cerca o al revés: tu carita siempre es mi vista favorita. Gracias por regalarme también tus payasadas, mi muñequita. 😻</p>
+                <span class="video-card__emojis" aria-hidden="true">❤️ 👑 😻</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+    <!-- ==========================================================
+         SECCIÓN 5 · CARTA FINAL
+         Edita libremente los párrafos, la despedida y el secreto.
+         La canción de fondo también tiene aquí su dedicatoria.
+         ========================================================== -->
+    <section class="seccion carta" id="carta">
+      <div class="contenedor">
+        <article class="carta__sobre reveal">
+          <span class="carta__sello" aria-hidden="true">M</span>
+
+          <p class="carta__kicker">De mi corazón para el tuyo · ❤️</p>
+
+          <h2 class="carta__titulo">
+            <span class="carta__titulo-script">Para mi muñequita,</span>
+            mi vida, mi corazón <span class="carta__titulo-emojis">❤️👑😻</span>
+          </h2>
+
+          <!-- Dedicatoria de la canción (también suena de fondo en la página) -->
+          <div class="carta__cancion">
+            <span class="carta__cancion-icono" aria-hidden="true">♪</span>
+            <div>
+              <p class="carta__cancion-titulo">Nuestra canción · “Michelle” — Daniel Lema</p>
+              <p class="carta__cancion-dedicatoria">Esta canción está dedicada para mi MICHELLE ❤️👑</p>
+            </div>
+          </div>
+
+          <div class="carta__cuerpo">
+            <p>Si alguna vez dudas de lo mucho que significas para mí, vuelve aquí y léelo otra vez: eres mi pensamiento favorito al despertar y el último que se queda conmigo antes de dormir. Tu risa me arregla los días, tu abrazo me devuelve la calma y tu forma de quererme me hace querer ser mejor.</p>
+
+            <p>Gracias por ser mi angelito, mi compañera y mi persona. Prometo seguir eligiéndote sin dudar, cuidar tus sueños y celebrar tus victorias como si fueran mías. Quiero llenar este álbum con más fotos, más risas, más planes y más “nosotros”.</p>
+
+            <p>Y si la vida nos pone días difíciles, que nunca nos falte lo nuestro: hablarnos claro, decirnos cuánto nos amamos y recordar que siempre somos un equipo. Porque a tu lado hasta los días normales se sienten como mi lugar favorito.</p>
+
+            <p>Te amo infinito, Michellita. ❤️👑😻</p>
+          </div>
+
+          <p class="carta__despedida">Con todo mi amor,</p>
+          <p class="carta__firma">Tuyo, siempre.</p>
+
+          <div class="carta__acciones">
+            <button class="boton boton--secreto" type="button" id="botonSecreto" aria-expanded="false" aria-controls="secretoCarta">
+              <span id="textoSecreto">Un último secreto</span> ❤️
+            </button>
+          </div>
+
+          <!-- EDITAR AQUÍ EL SECRETO QUE SE DESCUBRE CON EL BOTÓN -->
+          <p class="carta__secreto" id="secretoCarta" hidden>
+            P.D. Cada vez que mires estas fotos quiero que recuerdes que hay alguien que te ama incluso en los días grises. Eres, y serás siempre, mi casualidad más bonita. 👑😻
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================
+       PIE DE PÁGINA
+       ========================================================== -->
+  <footer class="footer">
+    <div class="contenedor footer__inner">
+      <span class="footer__nombre">Para Michelle</span>
+      <p>Hecho a mano, con todo mi amor, para la dueña de mis días.</p>
+      <p class="footer__emojis" aria-hidden="true">❤️ 👑 😻</p>
+      <p class="footer__copy">Nuestro rinconcito · 2026</p>
+    </div>
+  </footer>
+
+  <!-- ==========================================================
+       PORTADA DE BIENVENIDA · la canción empieza con un toque
+       (los navegadores no permiten reproducir audio sin interacción)
+       ========================================================== -->
+  <div class="portada" id="portada" role="dialog" aria-modal="true" aria-labelledby="portadaTitulo">
+    <div class="portada__fondo" aria-hidden="true">
+      <span class="portada__aura portada__aura--uno"></span>
+      <span class="portada__aura portada__aura--dos"></span>
+      <span class="portada__corazon" style="--x: 12%; --y: 26%; --t: 11s; --r: 0s;">♥</span>
+      <span class="portada__corazon" style="--x: 87%; --y: 20%; --t: 13s; --r: -3s;">♥</span>
+      <span class="portada__corazon" style="--x: 20%; --y: 78%; --t: 10s; --r: -6s;">♥</span>
+      <span class="portada__corazon" style="--x: 82%; --y: 72%; --t: 12s; --r: -1s;">♥</span>
+    </div>
+
+    <div class="portada__tarjeta">
+      <div class="portada__disco" aria-hidden="true">
+        <span class="portada__disco-corazon">♥</span>
+      </div>
+
+      <p class="portada__kicker">Un regalo con banda sonora</p>
+      <p class="portada__nombre" id="portadaTitulo">Michelle</p>
+
+      <!-- Esta dedicatoria es la que pidió el corazón: no la borres ❤️ -->
+      <p class="portada__dedicatoria">Esta canción está dedicada para mi MICHELLE ❤️👑</p>
+      <p class="portada__texto">Dale play, sube un poquito el volumen y recorramos juntos nuestros recuerdos.</p>
+
+      <div class="portada__acciones">
+        <button class="boton boton--primario boton--musica" id="botonEntrar" type="button">
+          <svg class="boton__icono" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M8 5v14l11-7z" fill="currentColor"/>
+          </svg>
+          Entrar con nuestra canción
+        </button>
+        <button class="portada__sin-musica" id="botonEntrarSinMusica" type="button">Entrar sin música</button>
+      </div>
+
+      <p class="portada__cancion">“Michelle” · Daniel Lema</p>
+    </div>
+  </div>
+
+  <!-- ==========================================================
+       REPRODUCTOR FLOTANTE · controla la canción en todo momento
+       ========================================================== -->
+  <aside class="reproductor" id="reproductor" aria-label="Reproductor de nuestra canción">
+    <audio id="cancion" src="assets/audio/michelle-daniel-lema.mp3" loop preload="auto"></audio>
+
+    <div class="reproductor__disco" aria-hidden="true">
+      <span class="reproductor__disco-corazon">♥</span>
+    </div>
+
+    <div class="reproductor__info">
+      <p class="reproductor__dedicatoria">Esta canción está dedicada para mi Michelle ❤️👑</p>
+      <p class="reproductor__titulo"><strong>Michelle</strong> · Daniel Lema</p>
+      <div class="reproductor__linea">
+        <input class="reproductor__rango" id="progresoCancion" type="range"
+               min="0" max="100" step="0.1" value="0" aria-label="Progreso de la canción">
+        <span class="reproductor__tiempo" id="tiempoCancion">0:00</span>
+      </div>
+    </div>
+
+    <button class="reproductor__boton" id="botonCancion" type="button"
+            aria-label="Reproducir nuestra canción" aria-pressed="false">
+      <svg class="reproductor__icono reproductor__icono--play" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M8 5v14l11-7z" fill="currentColor"/>
+      </svg>
+      <svg class="reproductor__icono reproductor__icono--pausa" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M6 5h4v14H6zM14 5h4v14h-4z" fill="currentColor"/>
+      </svg>
+    </button>
+  </aside>
+
+  <!-- ==========================================================
+       VISOR DE FOTOS (LIGHTBOX)
+       ========================================================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitulo" hidden>
+    <div class="lightbox__fondo" id="fondoLightbox" aria-hidden="true"></div>
+
+    <div class="lightbox__caja">
+      <button class="lightbox__cerrar" id="cerrarLightbox" type="button" aria-label="Cerrar visor">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div class="lightbox__visor">
+        <button class="lightbox__flecha lightbox__flecha--izq" id="fotoAnterior" type="button" aria-label="Foto anterior">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+
+        <div class="lightbox__marco">
+          <img class="lightbox__imagen" id="lightboxImagen" src="" alt="">
+        </div>
+
+        <button class="lightbox__flecha lightbox__flecha--der" id="fotoSiguiente" type="button" aria-label="Foto siguiente">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+
+      <div class="lightbox__info">
+        <p class="lightbox__contador" id="lightboxContador">01 / 17</p>
+        <h3 class="lightbox__titulo" id="lightboxTitulo">Nuestro recuerdo</h3>
+        <p class="lightbox__frase" id="lightboxFrase"></p>
+        <p class="lightbox__emojis" aria-hidden="true">❤️👑😻</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
